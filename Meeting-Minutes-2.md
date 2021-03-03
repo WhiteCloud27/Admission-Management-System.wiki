@@ -1,4 +1,5 @@
 Date/Location:28-02-2021, Slack
+
 Attendees: Mahbub Islam Mahim(MM), Rama Kundu Prova(RP), Samin Yasar Chowdhury(SY), Md. Azizul(MA), Mallika Dey(MD)
 Start Time: 9:30 PM
 End Time: 10:10 PM
@@ -14,8 +15,9 @@ Actions
 * Study about standard coding format that we that we have chosen.
 * Study about framework(Spring).
 
-Action	Allocated team member(s)	deadline
-Standard coding	All	07/03/2021
-Documentation tool	All	08/03/2021
-Framework	All	09/03/2021
+Action	                    Allocated team member(s)	     deadline
+Standard coding	                     All	            07/03/2021
+Documentation tool	             All	            08/03/2021
+Framework	                     All	            09/03/2021
+
 
