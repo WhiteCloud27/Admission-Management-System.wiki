@@ -16,6 +16,7 @@ End Time: 10:40pm<br>
 
 <ol>
 <li>Create github repository and add other team members.</li>
+<li>Research on coding standards.</li>
 <li>Research on documentation tools.</li>
 </ol>
 
