@@ -1,6 +1,6 @@
 Date/Location:28-02-2021, Slack
 
-Attendees: Mahbub Islam Mahim(MM), Rama Kundu Prova(RP), Samin Yasar Chowdhury(SY), Md. Azizul(MA), Mallika Dey(MD)
+Attendees: Mahbub Islam Mahim(MM), Rama Kundu Prova(RP), Samin Yasar Chowdhury(SC), Md. Azizul(MA), Mallika Dey(MD)
 
 Start Time: 9:30 PM
 
