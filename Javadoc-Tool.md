@@ -37,5 +37,7 @@ javadoc file_name or javadoc package_name</p>
 This link provides all about JavaDoc and its tutorial. Follow this.
 </p>
 
-Link:<a href="https://www.softwaretestinghelp.com/javadoc-tool/"> Click here </a>
+Link:
+Article:<a href="https://www.softwaretestinghelp.com/javadoc-tool/"> Click here </a><br>
+Video:<a href="https://www.youtube.com/watch?v=9TuKt5G4MVo"> Click here </a>
 
