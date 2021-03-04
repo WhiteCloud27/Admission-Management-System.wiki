@@ -13,16 +13,19 @@ Decisions
 
 Actions
 =======
-* Study about Documentation tool (JavaDoc).
-* Study about standard coding format that we that we have chosen.
-* Study about framework(Spring).
+1. Study about Documentation tool (JavaDoc).<br>
+2. Study about standard coding format that we that we have chosen.<br>
+3. Study about framework(Spring).
+<table border="1">
+<tr>
+<th>Action</th>	                  <th>  Allocated team member(s)</th>	    <th> deadline</th>
+</tr>
 
-Action	                    Allocated team member(s)	     deadline
+<tr><td>Action 1</td>                   <td>  All</td>	          <td>  07/03/2021</td></tr>
 
-Standard coding	                     All	            07/03/2021
+<tr><td>Action 2</td>	            <td> All	</td>           <td> 08/03/2021</td></tr>
 
-Documentation tool	             All	            08/03/2021
-
-Framework	                     All	            09/03/2021
+<tr><td>Action 3</td>	                   <td>  All</td>	            <td>09/03/2021</td></tr>
+</table>
 
 
