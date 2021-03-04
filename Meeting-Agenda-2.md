@@ -1,4 +1,4 @@
-Date/Location: 28 February 2021, Slack
+Date/Location: 28 February 2021, Google meet
 
 Information Updates/Reminders
 
