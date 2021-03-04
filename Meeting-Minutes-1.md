@@ -9,6 +9,7 @@ End Time: 10:40pm<br>
 <ul>
  <li>Java is selected as programming language.</li>
  <li>Need to research on coding standards and documentation tools.</li>
+<li>"Spring" is selected as framework.</li>
 </ul>
 
 <h2>Actions</h2>
