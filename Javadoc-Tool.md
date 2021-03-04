@@ -34,7 +34,7 @@ javadoc file_name or javadoc package_name</p>
 •	Takes time to write and needs to manage as code functionality changes. (Don't think this is a major issue.</p>
 
 <p>
-This link provides all about JavaDoc and its tutorial. Follow this.
+These links provide all about JavaDoc and its tutorial. Follow this.
 </p>
 
 Link:
