@@ -1,4 +1,4 @@
-Date/Location:28-02-2021, Slack
+Date/Location:28-02-2021, Google meet
 
 Attendees: Mahbub Islam Mahim(MM), Rama Kundu Prova(RP), Samin Yasar Chowdhury(SC), Md. Azizul(MA), Mallika Dey(MD)
 
