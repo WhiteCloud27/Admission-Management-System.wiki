@@ -37,10 +37,14 @@ class MyClass
 <div>
 	<b>Member Order:</b><br>
 This member order will be used.....<br>
-1. Class variables<br>
-2. Instance variables<br>
-3. Constructors<br>
-4. Methods
+1. Private fields and constants.<br>
+2. Public constants.<br>
+3. Public read-only static fields.<br>
+4. Factory Methods<br>
+5. Constructors and the Finalizer<br>
+6. Events<br>
+7. Public Properties <br>
+8. Other methods/private properties in calling order
 </div>
 
 <div>
