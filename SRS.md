@@ -168,8 +168,8 @@ Students will use this system for their admission related procedure. If they nee
 
 Operating environment for the Admission Management System is listed as follows :
 * Operating System : Windows.
-* Database : mysql
-* Platform : Java,Spring Framework
+* Database : mysql, firebase
+* Platform : Java, Spring Framework
 
 
 ### 2.4 Constraints 
