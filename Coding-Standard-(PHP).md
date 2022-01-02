@@ -6,7 +6,7 @@ Example:<br>
 studentName, studentRegistrationNumber.
 </div>
 <div>
-	<b>Constants Name:</b><br>
+	<h3><b>Constants Name:</b><br></h3>
 Constants should be written in all capital letters
 with underscores separating words.<br>
 Example:<br>
@@ -14,13 +14,13 @@ MAX_OVERFLOW<br>
 </div>
 
 <div>
-	<b>Method Name:</b><br>
+	<h3><b>Method Name:</b><br></h3>
 Method name should follow <i>camel casing</i>.</br>
 Example:<br>
 myFunction()<br>
 </div>
 <div>
-	<b>Package and Module Names:</b><br>
+	<h3><b>Package and Module Names:</b><br></h3>
 Package or module name should be in lower case and short. For multiple word
 variable the name should be in lower case with underscores".<br>
 Example:<br>
@@ -31,13 +31,13 @@ my_pack
 
 
 <div>
-	<b>Class Name:</b><br>
+	<h3><b>Class Name:</b><br></h3>
 Class names should normally use the <i>Pascal Casing</i> convention.
 Example:<br>
 class MyClass
 </div>
 <div>
-	<b>Member Order:</b><br>
+	<h3><b>Member Order:</b><br></h3>
 This member order will be used.....<br><br>
 Constants<br>
     public const<br>
@@ -61,7 +61,7 @@ Methods<br>
 </div>
 
 <div>
-<b>Interface</b><br>
+<h3><b>Interface</b><br>
 Interface name should be started with "I" as a prefix and should follow <i>Pascal
 Casing</i> convention.
 </div>
