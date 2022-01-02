@@ -1,12 +1,12 @@
-<h2>Naming Convention:</h2>
+<h2>Naming Convention</h2>
 <div>
-	<h3><b>Variable Name:</b><br></h3>
+	<h3><b>Variable Name</b><br></h3>
 Variable name should follow <i>Camel Casing</i>.<br>
 Example:<br>
 studentName, studentRegistrationNumber.
 </div>
 <div>
-	<h3><b>Constants Name:</b><br></h3>
+	<h3><b>Constant Name</b><br></h3>
 Constants should be written in all capital letters
 with underscores separating words.<br>
 Example:<br>
@@ -14,13 +14,13 @@ MAX_OVERFLOW<br>
 </div>
 
 <div>
-	<h3><b>Method Name:</b><br></h3>
-Method name should follow <i>camel casing</i>.</br>
+	<h3><b>Method Name</b></h3>
+Method name should follow <i>camel casing</i>.<br>
 Example:<br>
 myFunction()<br>
 </div>
 <div>
-	<h3><b>Package and Module Names:</b><br></h3>
+	<h3><b>Package and Module Name</b><br></h3>
 Package or module name should be in lower case and short. For multiple word
 variable the name should be in lower case with underscores".<br>
 Example:<br>
@@ -31,13 +31,13 @@ my_pack
 
 
 <div>
-	<h3><b>Class Name:</b><br></h3>
-Class names should normally use the <i>Pascal Casing</i> convention.
+	<h3><b>Class Name</b></h3>
+Class names should normally use the <i>Pascal Casing</i> convention.<br>
 Example:<br>
 class MyClass
 </div>
 <div>
-	<h3><b>Member Order:</b><br></h3>
+	<h3><b>Member Order</b><br></h3>
 This member order will be used.....<br><br>
 Constants<br>
     public const<br>
@@ -61,18 +61,18 @@ Methods<br>
 </div>
 
 <div>
-<h3><b>Interface</b><br>
+<h3><b>Interface Name</b><br></h3>
 Interface name should be started with "I" as a prefix and should follow <i>Pascal
 Casing</i> convention.
 </div>
 
 <div>
-<b>Exception Names:</b><br>
+<h3><b>Exception Name</b><br></h3>
  Exception Names should follow <i>Pascal Casing convention</i> and suffix "Error" (if the
 exception actually is an error).
 </div>
 <div>
-<h2>Layout Convention:</h2><br>
+<h2>Layout Convention</h2>
 * A white-space should be added around operators, like +, -, ==, etc.<br>
 * Parentheses will be always used after keywords if, else, do, while, for.<br>
 * Opening and closing parenthesis should be on a new line
