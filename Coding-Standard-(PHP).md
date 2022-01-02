@@ -73,7 +73,7 @@ exception actually is an error).
 </div>
 <div>
 <h2>Layout Convention:</h2><br>
-1.A white-space should be added around operators, like +, -, ==, etc.<br>
-2.Parentheses will be always used after keywords if, else, do, while, for.<br>
-3. Opening and closing parenthesis should be on a new line
+* A white-space should be added around operators, like +, -, ==, etc.<br>
+* Parentheses will be always used after keywords if, else, do, while, for.<br>
+* Opening and closing parenthesis should be on a new line
 </div>
