@@ -36,19 +36,19 @@ class MyClass
 </div>
 <div>
 	<b>Member Order:</b><br>
-This member order will be used.....<br>
+This member order will be used.....<br><br>
 Constants<br>
     public const<br>
     protected const<br>
-    private const<br>
-Properties
+    private const<br><br>
+Properties<br>
     public static properties<br>
     public properties<br>
     protected static properties<br>
     protected properties<br>
     private static properties<br>
-    private properties<br>
-Methods
+    private properties<br><br>
+Methods<br>
     magic methods<br>
     public static methods<br>
     public methods<br>
