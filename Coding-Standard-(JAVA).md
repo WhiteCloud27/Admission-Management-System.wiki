@@ -22,7 +22,9 @@ myFunction()<br>
 <div>
 	<b>Package and Module Names:</b><br>
 Package or module name should be in lower case and short. For multiple word
-variable the should in \lower case with underscores".
+variable the name should be in lower case with underscores".
+Example:<br>
+my_pack
 </div>
 
 
