@@ -20,7 +20,7 @@ Example:<br>
 myFunction()<br>
 </div>
 <div>
-	<b>Package and Module Names:</br><br>
+	<b>Package and Module Names:</b><br>
 Package or module name should be in lower case and short. For multiple word
 variable the name should be in lower case with underscores".<br>
 Example:<br>
