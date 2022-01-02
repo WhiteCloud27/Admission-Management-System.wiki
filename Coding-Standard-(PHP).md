@@ -1,6 +1,6 @@
 <h2>Naming Convention:</h2>
 <div>
-	<b>Variable Name:</b><br>
+	<h3><b>Variable Name:</b><br></h3>
 Variable name should follow <i>Camel Casing</i>.<br>
 Example:<br>
 studentName, studentRegistrationNumber.
