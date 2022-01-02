@@ -62,21 +62,18 @@ Methods<br>
 
 <div>
 <b>Interface</b><br>
-Use adjective phrases for interfaces, with "I" as a prefix. And use <i>Pascal
+Interface name should be started with "I" as a prefix and should follow <i>Pascal
 Casing</i> convention.
 </div>
 
 <div>
 <b>Exception Names:</b><br>
-Because exceptions should be classes, the class naming convention applies here.
-However, you should use the suffix "Error" on your exception names (if the
+ Exception Names should follow <i>Pascal Casing convention</i> and suffix "Error" (if the
 exception actually is an error).
 </div>
 <div>
 <h2>Layout Convention:</h2><br>
-1. Keep one white-space between keywords like if and the
-expression,but don't add white-space after and before.<br>
-2. Add a white-space around operators, like +, -, ==, etc.<br>
-3. Always use parentheses after keywords if, else, do, while, for.<br>
-4. Always put opening and closing parenthesis on a new line
+1.A white-space should be added around operators, like +, -, ==, etc.<br>
+2.Parentheses will be always used after keywords if, else, do, while, for.<br>
+3. Opening and closing parenthesis should be on a new line
 </div>
