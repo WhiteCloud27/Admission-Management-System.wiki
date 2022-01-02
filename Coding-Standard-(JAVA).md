@@ -37,14 +37,25 @@ class MyClass
 <div>
 	<b>Member Order:</b><br>
 This member order will be used.....<br>
-1. Private fields and constants.<br>
-2. Public constants.<br>
-3. Public read-only static fields.<br>
-4. Factory Methods<br>
-5. Constructors and the Finalizer<br>
-6. Events<br>
-7. Public Properties <br>
-8. Other methods/private properties in calling order
+Constants<br>
+    public const<br>
+    protected const<br>
+    private const<br>
+Properties
+    public static properties<br>
+    public properties<br>
+    protected static properties<br>
+    protected properties<br>
+    private static properties<br>
+    private properties<br>
+Methods
+    magic methods<br>
+    public static methods<br>
+    public methods<br>
+    protected static methods<br>
+    protected methods<br>
+    private static methods<br>
+    private methods<br>
 </div>
 
 <div>
