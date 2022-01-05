@@ -1,4 +1,4 @@
-Date/Location: 04-01-2022, Zoom<br>
+Date/Location: 02-01-2022, Zoom<br>
 Attendees:  Mahim , Mallika , Rama kundu, Yeasir<br>
 Start Time: 9:00pm<br>
 End Time: 9:30pm<br>
