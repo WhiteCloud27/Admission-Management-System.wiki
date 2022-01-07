@@ -174,7 +174,7 @@ Operating environment for the Admission Management System is listed as follows :
 
 ### 2.4 Constraints 
 
-* We have to develop the system using java, MySql, spring framework, and Javadoc.
+* We have to develop the system using PHP, MySql, Laravel framework, and doxygen.
 * The System must be able to run on client’s operating environment which is Windows.
 * We have to finish the project by the end of the semester.
 
