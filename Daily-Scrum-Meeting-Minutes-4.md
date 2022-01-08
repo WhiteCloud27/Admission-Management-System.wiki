@@ -14,7 +14,7 @@ Decisions
 
 Actions
 =======
-1. Fix the error.<br>
+1. Fix the errors.<br>
 2. Try LaRecipe and laravel idoc.<br>
 3. Solve all the problems'.
 <table border="1">
