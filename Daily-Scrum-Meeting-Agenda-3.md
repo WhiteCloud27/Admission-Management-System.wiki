@@ -1,4 +1,4 @@
-Date/Location:08-01-2022, Google meet
+Date/Location:07-01-2022, Google meet
 
 Attendees: Mahbub Islam Mahim(MM), Rama Kundu Prova(RP), Samin Yasar Chowdhury(SC), Md. Azizul(MA), Mallika Dey(MD)
 
