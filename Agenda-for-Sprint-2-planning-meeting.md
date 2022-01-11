@@ -1,4 +1,4 @@
-Date: 11-01-2022-----Time: 01:35pm------Location: Google Meet
+Date: 11-01-2022-----Time: 02:30pm------Location: Google Meet
 
 ## Sprint Goals
 Our team plans to implement five features of our project "Admission Management System" throughout the sprint.
