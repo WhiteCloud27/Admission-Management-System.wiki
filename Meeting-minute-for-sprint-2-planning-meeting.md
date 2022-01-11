@@ -22,9 +22,9 @@ Actions
 
 <tr><td>Action 1</td><td align="center">Mahim</td><td>14/01/2022</td></tr>
 
-<tr><td>Action 2</td><td align="center">Prova</td><td> 14/01/2022</td></tr>
+<tr><td>Action 2</td><td align="center">Azizul</td><td> 14/01/2022</td></tr>
 
-<tr><td>Action 3</td><td align="center">Aziul</td><td>14/01/2022</td></tr>
+<tr><td>Action 3</td><td align="center">Prova</td><td>14/01/2022</td></tr>
 <tr><td>Action 4</td><td align="center">Yasar</td><td>14/01/2022</td></tr>
 <tr><td>Action 5</td><td align="center">Mallika</td><td>14/01/2022</td></tr>
 </table>
