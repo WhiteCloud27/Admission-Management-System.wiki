@@ -15,10 +15,11 @@ Decisions Needed
 General Items
 
 =================
-Each team member have to implement their features-
-* 	RP - Analysis _Get seat Plan _implementation process
-* 	MA - Analysis _Get Result process_ implementation process
-*       MM - Analysis _Contact with authority_ implementation process
-*       SC - Analysis _Get allocated hall_ implementation process
-*       MD - Analysis _Get admitted_ implementation process
+
+Each team member have to implement their features -
+* 	RP - Analysis Get seat Plan implementation process
+* 	MA - Analysis Get Result process implementation process
+* 	MM - Analysis Contact with authority implementation process
+* 	SC - Analysis Get allocated hall implementation process
+* 	MD - Analysis Get admitted implementation process
 
