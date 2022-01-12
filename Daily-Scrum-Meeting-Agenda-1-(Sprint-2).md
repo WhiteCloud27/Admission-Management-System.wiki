@@ -1,4 +1,4 @@
-Date/Location: 12-January-2022 at 4:00pm in Slack<br/> <br/>
+Date/Location: 12-January-2022 at 4:00pm in Google meet<br/> <br/>
 Information Updates/Reminders
 
 
