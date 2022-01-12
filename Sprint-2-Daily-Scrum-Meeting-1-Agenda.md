@@ -3,7 +3,7 @@ Information Updates/Reminders
 
 
 =============================
-* 	We will be start implementing each individual’s assigned tasks
+* 	We will be implementing each individual’s assigned tasks
 
 Decisions Needed
 
@@ -17,9 +17,9 @@ General Items
 =================
 
 Each team member have to analysis their features -
-* 	RP - Analysis Get seat Plan implementation process
-* 	MA - Analysis Get Result process implementation process
-* 	MM - Analysis Contact with authority implementation process
-* 	SC - Analysis Get allocated hall implementation process
-* 	MD - Analysis Get admitted implementation process
+* 	RP - Implement Get seat Plan implementation process
+* 	MA - Implement Get Result process implementation process
+* 	MM - Implement Contact with authority implementation process
+* 	SC - Implement Get allocated hall implementation process
+* 	MD - Implement Get admitted implementation process
 
