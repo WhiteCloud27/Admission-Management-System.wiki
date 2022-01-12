@@ -16,7 +16,7 @@ General Items
 
 =================
 
-Each team member have to implement their features -
+Each team member have to analysis their features -
 * 	RP - Analysis Get seat Plan implementation process
 * 	MA - Analysis Get Result process implementation process
 * 	MM - Analysis Contact with authority implementation process
