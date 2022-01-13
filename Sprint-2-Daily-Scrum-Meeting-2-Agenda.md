@@ -1,4 +1,4 @@
-Date/Location: 13-January-2022 at 8:30pm in Google meet<br/> <br/>
+Date/Location: 13-January-2022 at 9:00pm in Google meet<br/> <br/>
 ## Information Updates/Reminders
 * We will solve the github branch issue
 * We will take a final decision about documentation tool
