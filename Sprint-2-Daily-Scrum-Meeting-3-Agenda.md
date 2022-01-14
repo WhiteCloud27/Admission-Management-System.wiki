@@ -1,4 +1,4 @@
-Date/Location: 14-January-2022 at 8:30pm in Google meet
+Date/Location: 14-January-2022 at 9:00pm in Google meet
 <br/>
 <br/>
 **Information Updates/Reminders**
